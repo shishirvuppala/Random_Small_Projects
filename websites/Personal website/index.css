@@ -1,0 +1,397 @@
+
+/* for changing tabs */
+
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    background-image: 
+    linear-gradient(to bottom, #e3dff0cc, #dbf3fdc0),
+    url(./images/back.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.section{
+    display:none;
+}
+
+.active{
+    display:block;
+}
+
+
+/*NAVBAR*/
+
+
+nav button{
+    all: unset;
+    cursor: pointer;
+}
+
+nav{
+    background-color: #114c5f;
+    height: 75px;
+    border-radius: 37.5px;
+    width: 100%;
+    margin-top: 100px;
+    margin-left: 400px;
+    opacity: 1;
+    z-index: 10;
+    display: flex;
+    flex-direction: row;
+}
+
+.navbutton{
+	font-family: "Inter" , sans-serif;
+	font-size:30px;
+    color: #BFB6BB;
+    margin-left: 80px;
+    align-self: center;
+}
+
+.navbutton:hover{
+    color:#70EE9C;
+}
+
+/*General*/
+
+
+.roundedbox{
+    text-align: center;
+    border-radius: 60px;
+    background-color: #70EE9C;
+    border: 1px solid black;
+    font-family: "Inter" , sans-serif;
+    text-align: center;
+    box-shadow: 2px 0px 3px rgba(0, 0, 0, 0.3);
+    padding:20px;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    flex-direction: column;
+    gap: 0;
+}
+
+.roundedbox p{
+    margin: 0px;
+}
+
+/*index */
+
+#index{
+    position:relative;
+    height: 1500px;
+    width:100%;
+}
+#index h3{
+    all: unset;
+    font-family: "Inter", sans-serif;
+    font-size: 64px;
+    position: absolute;
+    left:330px;
+    top:120px;
+}
+
+#intro1{
+    font-size: 32px;
+    margin:10px;
+    position: absolute;
+    top:280px;
+    left:150px;
+}
+#intro1 p{
+    margin:20px;
+}
+
+#intro2{
+    font-size: 24px;
+    position: absolute;
+    top:620px;
+    left:400px;
+}
+
+
+#intro3{
+    width:1243px;
+    height:376px;
+    border-radius: 79px;
+    font-size: 24px;
+    position: absolute;
+    top:950px;
+    left:150px;
+    background-color: #114c5f;
+    
+}
+
+#intro3 h1{
+    all: unset;
+    position: absolute;
+    font-size: 46px;
+    font-family: "Inter" , sans-serif;
+    left:450px;
+    top:10px;
+    font-weight: 600;
+    color: #BFB6BB;
+}
+
+#intro3 p{
+    text-align: center;
+    background-color: #39A9DB;
+    border-radius: 25px;
+    height:85px;
+    width:257px;
+    font-size: 16px;
+    font-family: "Inter" , sans-serif;
+    line-height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#k{
+    position: absolute;
+    top:100px;
+    left: 150px;
+}
+
+#s{
+    position: absolute;
+    top:250px;
+    left: 320px;
+}
+
+#h{
+    position: absolute;
+    top:150px;
+    left: 600px;
+}
+
+#v{
+    position: absolute;
+    top:200px;
+    left: 900px;
+}
+
+.image img{
+    border-radius: 100%;
+    border: black;
+    border-width: 2px;
+    border-style: solid;
+}
+
+.image{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top:150px;
+    left:950px;
+}
+
+.image p{
+    opacity: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+}
+
+.image:hover p{
+    opacity:1;
+}
+
+.image:hover{
+    transform: scale(1.02);
+}
+
+.image:active{
+    transform: scale(0.98);
+}
+
+/* Conatct */
+
+#contact{
+    position: relative;
+    height:600px;
+    width:100%;
+}
+
+#initcont{
+    position: absolute;
+    padding:20px;
+    top: 130px;
+    left:350px;
+}
+
+#socials{
+    position: absolute;
+    padding: 20px;
+    position: absolute;
+    top: 300px;
+    left: 520px;
+}
+
+/* Education */
+
+#education{
+    height:600px;
+    width:100%;
+    position: relative;
+}
+
+#education h2{
+    text-align: center;
+    font-size: 46px;
+    font-family: "Inter" , sans-serif;
+    margin: 50px;
+}
+
+#education table{
+    border: 1px solid #000000;
+    position: absolute;
+    top: 120px;
+    left:410px;
+}
+    
+#education th, td {
+    border: 1px solid #000000;
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 20px;
+}
+
+table #header{
+    background-color: #70EE9C;
+}
+
+table tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+
+/* Achievements */
+
+#achievements{
+    height:700px;
+    width:100%;
+    position: relative;
+}
+
+#achievements h2{
+    text-align: center;
+    font-size: 46px;
+    font-family: "Inter" , sans-serif;
+    margin: 50px;
+}
+
+#achievementbox{
+    border-radius: 60px;
+    background-color: #70EE9C;
+    border: 1px solid black;
+    font-family: "Inter" , sans-serif;
+    box-shadow: 2px 0px 3px rgba(0, 0, 0, 0.3);
+    padding:20px;
+    font-size: 20px;
+    line-height: 30px;
+    width:1000px;
+    position: absolute;
+    top:100px;
+    left:250px;
+}
+
+/* hobbies */
+
+#hobbies{
+    height:600px;
+    width:100%;
+    position: relative;
+}
+
+#hobbies h2{
+    text-align: center;
+    font-size: 46px;
+    font-family: "Inter" , sans-serif;
+    margin: 50px;
+}
+
+#hobbies h3{
+    text-align: center;
+    font-size: 30px;
+    font-family: "Inter" , sans-serif;
+    margin: 50px;
+}
+
+#hobbyicons{
+    position:absolute;
+    top:200px;
+    display: flex;
+    flex-direction: row;
+    width:100%;
+    justify-content: space-evenly;
+}
+
+
+#hobbyicons img{
+    height: 150px;
+    width: 150px;
+    border-radius: 100%;
+    border: black;
+    border-width: 2px;
+    border-style: solid;
+}
+
+.hobbyimage{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hobbyimage p{
+    opacity: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+}
+
+.hobbyimage:hover p{
+    opacity:1;
+}
+
+.hobbyimage:hover{
+    transform: scale(1.02);
+}
+
+.hobbyimage:active{
+    transform: scale(0.98);
+}
+
+#bighobbyimage{
+    height: 350px;
+    width: 350px;
+    border-radius: 100%;
+    position: absolute;
+    top: 500px;
+    left:150px;
+}
+
+#hello{
+    width:800px;
+    font-size: 25px;
+    position: absolute;
+    top:550px;
+    left:600px;
+}
+
+#hobbydetails{
+    display: none;
+}

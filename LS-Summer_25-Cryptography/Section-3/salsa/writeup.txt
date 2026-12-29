@@ -1,0 +1,3 @@
+I wasn't able to solve this fully but i shall write what i did
+
+i wasn't able to fully understand what the hint means as i dont how the salt can be used as a key. I wrote some code to test out things but wasn't able to find much

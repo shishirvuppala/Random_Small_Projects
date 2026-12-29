@@ -1,0 +1,8 @@
+YoS{4dd1t1v3_gr0up_15_h34v3n!!!}  is the flag
+
+If we go through the code.py we see that is is quite similiar to a normal Diffie-Hellman key exchange However instead of exponentiation, we use multiplication. This is very important because finding the multiplicative inverse if way easier than finding exponenetial inverse!
+
+Why? because finding exponential inverse requires trying to find inverse of a number wrt phi(pq) which is difficult as finding its prime factorisation is not easy.
+whereas for multiplicative inverse we just need to find inverse wrt to the prime, which can be done pretty easily comparatively and so we can easily find the inverse and so we can decipher the text quite easily.
+
+the cript attached is what i coded up to solve this question. the final line printed is the flag! 

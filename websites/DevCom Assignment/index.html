@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <link rel="stylesheet" href="style.css">
+        <title>Currency Conversion Tool</title>
+    </head>
+    <body> 
+        <h1> Currency Conversion Tool </h1>
+        <hr>
+        <br>
+        <div id="infobox">
+        <h4 style="font-family: monospace; color: rgb(0, 68, 35); text-align: center">Simply select the two currencies you want to convert between in the dropdown box and then put in the initial value in the first input box and press convert</h4>
+        </div>
+        <br>
+        <h2 id="startcountry" style="margin-left: 160px;">Select initial currency</h2>
+        <h2 id="endcountry">Select final currency</h2>
+        <br><br>
+        <select name = 'startingCurrency' id = 'startcurrency' style="margin-left: 160px;" >
+            <option value="">--- Select a Country ---</option>
+        </select>
+        <select name = 'startingCurrency' id = 'endcurrency' >
+            <option value="">--- Select a Country ---</option>
+        </select>
+        <br>
+        <br>
+        <input type="number" id="number" style="margin-left: 160px;">
+
+        <textarea readonly id="final"></textarea>
+        <br>
+        <br>
+        <br>
+        <button class="convertbutton" id="convert" style="margin-left: 480px;">Convert</button>
+        <button class="midconversions" id="midcons">Show best possible midconversions</button>
+        <h5 id ='displayer'></h5>
+        <script src = 'index.js'></script>
+    </body>
+</html>

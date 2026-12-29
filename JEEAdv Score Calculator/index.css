@@ -1,0 +1,58 @@
+h1{
+    text-align: center;
+}
+
+hr{
+    line-height: 2px;
+}
+
+h3{
+    font-size: large;
+}
+
+#htmls{
+    position: relative;
+    height:fit-content;
+    height: 300px;
+}
+
+#html1{
+    position: absolute;
+    top:50px;
+    left:350px;
+}
+
+#paper1{
+    position: absolute;
+    top:100px;
+    left:350px;
+    resize: none;
+    height: 100px;
+}
+
+#html2{
+    position: absolute;
+    top:50px;
+    left:950px;
+}
+
+#paper2{
+    position: absolute;
+    top:100px;
+    left:950px;
+    resize: none;
+    height: 100px;
+}
+
+#calsco{
+    position: absolute;
+    top:220px;
+    left:650px;
+    padding: 4px;
+    background-color: greenyellow;
+    font-size: large;
+    border-radius: 5px;
+}
+
+/*now we put the results*/
+

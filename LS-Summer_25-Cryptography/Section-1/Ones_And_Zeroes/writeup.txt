@@ -1,0 +1,15 @@
+the flag for this challenge is BEHIND_EVERY_CODE_IS_AN_ENIGMA
+
+The initial thought everyone would have is that this is binary and to convert it to hex and maybe use base64 to decode. However, this is not valid binary as hinted at by the hint.
+
+one thing to notice is that 1's are either single or in groups of 3's and 0's are either single, groups of 3s or groups of 7s. This seems reminiscent of morse code as when morse code is submitted to transmit a dot we hold for 1 unit of time and for a dash we hold for 3 time units.
+and 1 time unit space is between dots and dashes; 3 time units between characters; and 7 time units between words.
+
+SO by converting to morse code via this substitution
+1 = dot
+111 = dash
+0 = gap between dots and dashes
+000 = gap between characters
+0000000 = space
+
+and by running through a standard morse decrypter we get BEHIND_EVERY_CODE_IS_AN_ENIGMA

@@ -1,0 +1,168 @@
+body{
+    background-color: rgb(0, 129, 78);
+}
+
+hr {
+    height: 5px;
+    border: none;
+    background-color: rgb(0, 68, 35);
+}
+#infobox{
+    border-radius: 25px;
+    padding: 10px;
+    background-color: mediumspringgreen;
+    border: solid; 
+    border-color: rgb(0, 68, 35);
+}
+h1{
+    color:rgb(0, 68, 35);
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.divider {
+    border: none;
+    height: 1px;
+    background-color: gray;
+    margin: 0 10px;
+}
+
+#startcountry{
+    color:white;
+    font-size: 30px;
+    padding: 10px;
+    font-family: monospace;
+    display: inline;
+    margin-right: 260px;
+    margin-bottom: 50px;
+}
+
+#endcountry {
+    color:white;
+    font-size: 30px;
+    padding: 10px;
+    font-family: monospace;
+    display: inline;
+    margin-bottom: 50px;
+}
+
+select {
+    margin-bottom: 10px;
+    border: solid rgb(0, 68, 35);
+    width:400px;
+    height:40px;
+    font-size: 30px;
+    background-color: white;
+    text-align: center;
+    margin-right: 250px;
+}
+
+input{
+    border: solid rgb(0, 68, 35);
+    width:400px;
+    height: 30px;
+    font-size: 30px;
+    background-color: white;
+    text-align: right;
+    margin: 0;
+    padding: 0;
+    margin-right: 100px;
+    display: inline-block;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#startcurrency, #endcurrency{
+    height: 54px;
+    width: 400px;
+    border-radius: 27px;
+}
+
+#number{
+    margin-left: 0px;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+textarea{
+    border: solid rgb(0, 68, 35);
+    font-size: 25px;
+    width:400px;
+    height: 30px;
+    background-color: white;
+    text-align: right;
+    margin-top: 10px;
+    margin-left: 150px;
+    padding: 0;
+    display: inline-block;
+    resize: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.convertbutton {
+    background-color: mediumspringgreen;
+    color: rgb(0, 68, 35);
+    border: solid, rgb(0, 68, 35);
+    font-size: 20px;
+    padding: 20px;
+    cursor: pointer;
+    font-family: monospace;
+    border-radius: 25px;
+    margin-left: 350px;
+    margin-right: 10px;
+    transition: all 0.15s ease-in-out;
+}
+
+.convertbutton:hover{
+    background-color: rgb(0, 68, 35);
+    color: mediumspringgreen;
+    border: solid, rgb(0, 68, 35);
+    padding: 22px;
+}
+
+.convertbutton:active{
+    opacity: 0.4;
+}
+.midconversions{
+    background-color: rgb(65, 255, 214);
+    color: rgb(0, 8, 68);
+    font-family: monospace;
+    border: solid, rgb(0, 8, 68);
+    font-size: 20px;
+    padding: 20px;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: all 0.15s ease-in-out;
+}
+
+.midconversions:hover{
+    background-color: rgb(0, 8, 68);
+    color: rgb(65, 255, 214);
+    border: solid, rgb(0, 8, 68);
+    padding: 22px;
+}
+
+.midconversions:active{
+    opacity: 0.4;
+}
+
+h4{
+    color:white;
+    text-align: center;
+    font-size: 20px;
+}
+
+h5{
+    font-size: 20px;
+    text-align: center;
+}
+
+img{
+    height: 40px;
+    width: 40px;
+    margin-right: 100px;
+}

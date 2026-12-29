@@ -1,0 +1,5 @@
+wasn't able to fully solve this but ill try to tell you what i did
+
+now the gif contains certain text and we need to try to recover it, so what i did is wrote a python script to analyse the image and extract the black prt from each frame of the gif and combine the black parts of each frame and then finally fill background with white. Doing all that we get teh images we got
+
+but after that im not sure what to do.

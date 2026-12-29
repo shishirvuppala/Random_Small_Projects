@@ -1,0 +1,35 @@
+YoS{cr7pt0_1$_s0_mU3h_fUn_r1ght} is the flag
+
+first of all we need to unzip 100 times which obviously shoudlnt be done manually and so i wrote a bash script to do it for me. this bash script is linked as unzipper.
+
+now in warmup we have a brainfuck code
+
+++++++++++[>+>+++>+++++++>++++++++++<<<<-]>>>++++..----.-.++++++.+++++++++++.-------------------.+++.+++++.>----------.<-----.>----.<-.>---.<-------------------.>--------.-..++.-------.<.>++++++++++++++++.+++++.-------.---------.<+++.>-----.++++++++++++++++..--.<---.>+++.---------------.+++.+.+++++++++++.-----------------.++++++++++++++++.<.>----------.+.--.------.+++++++++++++++++.----------.+++++++++++.-----------.++++++++++.------------.+++++.----------.+.++++++++++++++.-----.---.++.----.+++++++++++++.<++++++++++++++++++.>.<+++++++++.++++.<++++++++++++++++++++.>-----.--..++++.---------.++++.>.<++.+.-.>++++.<-----.>----.<+++++.>---.<.++++.-----.>-.<+.>++++.<.>--.-.<+.--.>+++.<----.>.<+++++++.>---.<<.>>++++.<---.>-.<-.>--.<----.>.-.<++++++.--.>+++++++.<-.---.++++++.>-------.<<.>>++++.<-.++++.-------.--.>.-----.<++++++.<.>--.>++++++++.<-------.>----.<+++++.>-.<<.>++++.--.<+++.>---.-.>++.-.---.<-.+++++++.>+++++++.<-.>-----.++.----.+++++++.----.<-.>++++.<+++.-------.++.>----.<<---.>>--.<++.<+++.>----.>+.<++++++++.>--..+++.<--.>.<---.---.>---.---.<++++.<++++++++.
+
+and once we decode this this we get 
+
+'JJFEKVCFKZFVES2KJJLE2UZSJ5EUUS2VGJKVEU2KLJDUKVKUINDESNKMIVDVMQ2LJJNEIVKLKZFVKSKOJRKVKTSLJVFVMS2WJVITETSKIZHEKS2WJNGEWRK2IZBVGU2KI5FEWVSDKZJUWSZVIZLEGV2TI5EUMSSVKVHESPI='
+
+initial thought is to decode via base32 or base64. since it has only capitals base32 makes sense.
+we do base32 to the text 5 times to get sequentially
+
+
+JJFEKVCFKZFVES2KJJLE2UZSJ5EUUS2VGJKVEU2KLJDUKVKUINDESNKMIVDVMQ2LJJNEIVKLKZFVKSKOJRKVKTSLJVFVMS2WJVITETSKIZHEKS2WJNGEWRK2IZBVGU2KI5FEWVSDKZJUWSZVIZLEGV2TI5EUMSSVKVHESPI=
+
+
+JJETEVKRKJJVMS2OIJKU2URSJZGEUTCFI5LEGVCKJZDUKVKUINLUUNKMKVKVMQ2NJFNEKVKLKEZFCSSJGJKVCVSKK5FVCWSGIFJUUNI=
+
+
+JI2UQRSVKNBUMR2NLJLEGVCTJNGEUTCWJ5LUUVCMIZEUKQ2QJI2UQVJWKQZFASJ5
+
+
+J5HFUSCFGMZVCTSKLJLVOWJTLFIECPJ5HU6T2PI=
+
+
+ONZHE33QNJZWWY3YPA======
+
+
+srropjskcxx
+
+now using vigenere ciphere(since the hint says KEY in uppercase key is prob key to some cipher) with key 'key' we get the word intelligent which we can use to open the file.
+

@@ -1,0 +1,25 @@
+classical_encryptions_often_involve_a_lot_of_guesses_as_to_what_the_encrpytion_scheme_used_is is the flag(i think im not sure how spacing works for this flag)
+
+we have three parts to this flag and to decode each we must use a different cipher
+
+1.) we have a reference to killing pigs, this points us to the bacon cipher and by using this cipher to decrypt we get CLASSICALENCRYPTIONS
+
+2.) square my dramatics lead and Shakespeare and 25 letters all point to the use of Playfair cipher. BUT actually this is not the case but it is a clue about putting it in a square when we put it in a square we get
+O I V T E
+F N E O S
+T V A F S
+E O L G E
+N L O U S
+
+now reading columnwise we get
+OFTEN INVOLVE A LOT OF GUESSES
+
+3.)This is rail fence cipher with 2 rows so it is written as 
+A_T_W_A_T_E_N_R_P_I_N_C_E_E_S_D_S
+_S_O_H_T_H_E_C_Y_T_O_S_H_M_U_E_I_
+
+and combining we get 
+AS TO WHAT THE ENCRYPTION SCHEME IS
+
+So combining the flag we get(putting spaces where required)
+{classical_encryptions_often_involve_a_lot_of_guesses_as_to_what_the_encrpytion_scheme_used_is}

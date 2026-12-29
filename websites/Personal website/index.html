@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+        <meta charset="UTF-08">
+        <style>           
+            /* for changing tabs */
+
+
+            body::-webkit-scrollbar {
+            display: none;
+            }
+
+            body {
+                overflow-x: hidden;
+                margin: 0;
+                padding: 0;
+                background-image: 
+                linear-gradient(to bottom, #e3dff0cc, #dbf3fdc0),
+                url(./images/back.jpg);
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-attachment: fixed;
+            }
+
+            .section{
+                display:none;
+            }
+
+            .active{
+                display:block;
+            }
+
+
+            /*NAVBAR*/
+
+
+            nav button{
+                all: unset;
+                cursor: pointer;
+            }
+
+            nav{
+                background-color: #114c5f;
+                height: 75px;
+                border-radius: 37.5px;
+                width: 100%;
+                margin-top: 100px;
+                margin-left: 400px;
+                opacity: 1;
+                z-index: 10;
+                display: flex;
+                flex-direction: row;
+            }
+
+            .navbutton{
+                font-family: "Inter" , sans-serif;
+                font-size:30px;
+                color: #BFB6BB;
+                margin-left: 80px;
+                align-self: center;
+            }
+
+            .navbutton:hover{
+                color:#70EE9C;
+            }
+
+            /*General*/
+
+
+            .roundedbox{
+                text-align: center;
+                border-radius: 60px;
+                background-color: #70EE9C;
+                border: 1px solid black;
+                font-family: "Inter" , sans-serif;
+                text-align: center;
+                box-shadow: 2px 0px 3px rgba(0, 0, 0, 0.3);
+                padding:20px;
+                display: flex;
+                justify-content: center;
+                align-self: center;
+                flex-direction: column;
+                gap: 0;
+            }
+
+            .roundedbox p{
+                margin: 0px;
+            }
+
+            /*index */
+
+            #index{
+                position:relative;
+                height: 1500px;
+                width:100%;
+            }
+            #index h3{
+                all: unset;
+                font-family: "Inter", sans-serif;
+                font-size: 64px;
+                position: absolute;
+                left:330px;
+                top:120px;
+            }
+
+            #intro1{
+                font-size: 32px;
+                margin:10px;
+                position: absolute;
+                top:280px;
+                left:150px;
+            }
+            #intro1 p{
+                margin:20px;
+            }
+
+            #intro2{
+                font-size: 24px;
+                position: absolute;
+                top:620px;
+                left:400px;
+            }
+
+
+            #intro3{
+                width:1243px;
+                height:376px;
+                border-radius: 79px;
+                font-size: 24px;
+                position: absolute;
+                top:950px;
+                left:150px;
+                background-color: #114c5f;
+                
+            }
+
+            #intro3 h1{
+                all: unset;
+                position: absolute;
+                font-size: 46px;
+                font-family: "Inter" , sans-serif;
+                left:450px;
+                top:10px;
+                font-weight: 600;
+                color: #BFB6BB;
+            }
+
+            #intro3 p{
+                text-align: center;
+                background-color: #39A9DB;
+                border-radius: 25px;
+                height:85px;
+                width:257px;
+                font-size: 16px;
+                font-family: "Inter" , sans-serif;
+                line-height: 20px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            #k{
+                position: absolute;
+                top:100px;
+                left: 150px;
+            }
+
+            #s{
+                position: absolute;
+                top:250px;
+                left: 320px;
+            }
+
+            #h{
+                position: absolute;
+                top:150px;
+                left: 600px;
+            }
+
+            #v{
+                position: absolute;
+                top:200px;
+                left: 900px;
+            }
+
+            .image img{
+                border-radius: 100%;
+                border: black;
+                border-width: 2px;
+                border-style: solid;
+            }
+
+            .image{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                position: absolute;
+                top:150px;
+                left:950px;
+            }
+
+            .image p{
+                opacity: 0;
+                font-family: "Inter", sans-serif;
+                font-size: 20px;
+            }
+
+            .image:hover p{
+                opacity:1;
+            }
+
+            .image:hover{
+                transform: scale(1.02);
+            }
+
+            .image:active{
+                transform: scale(0.98);
+            }
+
+            /* Conatct */
+
+            #contact{
+                position: relative;
+                height:600px;
+                width:100%;
+            }
+
+            #initcont{
+                position: absolute;
+                padding:20px;
+                top: 130px;
+                left:350px;
+            }
+
+            #socials{
+                position: absolute;
+                padding: 20px;
+                position: absolute;
+                top: 300px;
+                left: 520px;
+            }
+
+            /* Education */
+
+            #education{
+                height:600px;
+                width:100%;
+                position: relative;
+            }
+
+            #education h2{
+                text-align: center;
+                font-size: 46px;
+                font-family: "Inter" , sans-serif;
+                margin: 50px;
+            }
+
+            #education table{
+                border: 1px solid #000000;
+                position: absolute;
+                top: 120px;
+                left:410px;
+            }
+                
+            #education th, td {
+                border: 1px solid #000000;
+                padding: 12px 20px;
+                text-align: center;
+                font-size: 20px;
+            }
+
+            table #header{
+                background-color: #70EE9C;
+            }
+
+            table tr:nth-child(odd) {
+            background-color: #ffffff;
+            }
+
+            table tr:nth-child(even) {
+            background-color: #f2f2f2;
+            }
+
+
+            /* Achievements */
+
+            #achievements{
+                height:700px;
+                width:100%;
+                position: relative;
+            }
+
+            #achievements h2{
+                text-align: center;
+                font-size: 46px;
+                font-family: "Inter" , sans-serif;
+                margin: 50px;
+            }
+
+            #achievementbox{
+                border-radius: 60px;
+                background-color: #70EE9C;
+                border: 1px solid black;
+                font-family: "Inter" , sans-serif;
+                box-shadow: 2px 0px 3px rgba(0, 0, 0, 0.3);
+                padding:20px;
+                font-size: 20px;
+                line-height: 30px;
+                width:1000px;
+                position: absolute;
+                top:100px;
+                left:250px;
+            }
+
+            /* hobbies */
+
+            #hobbies{
+                height:600px;
+                width:100%;
+                position: relative;
+            }
+
+            #hobbies h2{
+                text-align: center;
+                font-size: 46px;
+                font-family: "Inter" , sans-serif;
+                margin: 50px;
+            }
+
+            #hobbies h3{
+                text-align: center;
+                font-size: 30px;
+                font-family: "Inter" , sans-serif;
+                margin: 50px;
+            }
+
+            #hobbyicons{
+                position:absolute;
+                top:200px;
+                display: flex;
+                flex-direction: row;
+                width:100%;
+                justify-content: space-evenly;
+            }
+
+
+            #hobbyicons img{
+                height: 150px;
+                width: 150px;
+                border-radius: 100%;
+                border: black;
+                border-width: 2px;
+                border-style: solid;
+            }
+
+            .hobbyimage{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .hobbyimage p{
+                opacity: 0;
+                font-family: "Inter", sans-serif;
+                font-size: 20px;
+            }
+
+            .hobbyimage:hover p{
+                opacity:1;
+            }
+
+            .hobbyimage:hover{
+                transform: scale(1.02);
+            }
+
+            .hobbyimage:active{
+                transform: scale(0.98);
+            }
+
+            #bighobbyimage{
+                height: 350px;
+                width: 350px;
+                border-radius: 100%;
+                position: absolute;
+                top: 500px;
+                left:150px;
+            }
+
+            #hello{
+                width:800px;
+                font-size: 25px;
+                position: absolute;
+                top:550px;
+                left:600px;
+            }
+
+            #hobbydetails{
+                display: none;
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <button class = "navbutton" onclick="changePage('index')">Home</button>
+            <button class = "navbutton" onclick="changePage('contact')">Contact</button>
+            <button class = "navbutton" onclick="changePage('hobbies')">Hobbies</button>
+            <button class = "navbutton" onclick="changePage('achievements')">Achievements</button>
+            <button class = "navbutton" onclick="changePage('education')">Education</button>
+        </nav>
+        <div id="index" class = "section active">
+            <img src="./images/keyboard.jpg" alt="">
+            <img src="./images/debating.jpg" alt="" style="width:0;height:0;opacity:0;position:absolute;" loading="eager">
+            <img src="./images/mathematics.png" alt="" style="width:0;height:0;opacity:0;position:absolute;" loading="eager">
+            <img src="./images/tabletennis.jpg" alt="" style="width:0;height:0;opacity:0;position:absolute;" loading="eager">
+            <img src="./images/gaming.png" alt="" style="width:0;height:0;opacity:0;position:absolute;" loading="eager">
+            <h3>Hello Site Visitors!</h3>
+            <div class="roundedbox" id="intro1" style="width: 612px">
+                <p>My name is Shishir Vuppala and this is a personal website i made for one of my courses.</p>
+            </div>
+            <div class ="image" id="profimage">
+                <img src ="./images/smart.jpg" style="width:400px; height:400px;"/>
+                <p>Smart Water is the secret to my Success</p>
+            </div>
+            <div class="roundedbox" id="intro2" style="width: 720px">
+                <p>I am a freshman at IIT Bombay studying Computer Science Engineering set to graduate in 2028.</p> 
+                <p>As of the making of this website i'm in my second semester.</p><br>
+                <p>My interests include mathematics, debating, gaming and computer science of course :).</p>
+                <p>Click on the tabs in the navbar to to know more.</p>
+            </div>
+            <div id="intro3">
+                <h1>TESTIMONIES</h1>
+                <p class = "reviews" id="k">The best website i have seen till now!<br>-Krishna</p>
+                <p class = "reviews" id="s">the design of this website is somewhat nice i guess<br>-Sai</p>
+                <p class = "reviews" id="h">This is truly one of the websites of all time<br>-Shishir</p>
+                <p class = "reviews" id="v">I can personally attest to this website being good<br>-Vuppala</p>
+            </div>
+        </div>
+        <div id="education" class="section">
+            <h2>EDUCATION</h2>
+            <table>
+                <tr id="header">
+                    <th>#</th>
+                    <th>Institution Name</th>
+                    <th>Grades</th>
+                    <th>From</th>
+                    <th>To</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Eurokids, Hyderabad</td>
+                    <td>NUR - LKG</td>
+                    <td>2009</td>
+                    <td>2010</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>St. Peters School, Kaikondrahalli</td>
+                    <td>UKG - 10th</td>
+                    <td>2011</td>
+                    <td>2022</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>JSS Public School, HSR</td>
+                    <td>11th</td>
+                    <td>2022</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>GR International School, Kanakapura</td>
+                    <td>12th</td>
+                    <td>2023</td>
+                    <td>2024</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>IIT Bombay</td>
+                    <td>Btech CSE</td>
+                    <td>2024</td>
+                    <td>2028</td>
+                </tr>
+            </table>
+        </div>
+        <div id = "achievements" class="section">
+            <h2> ACHIEVEMENTS </h2>
+            <div id = "achievementbox" >
+                <ul>
+                    <li>Got AIR 72 in JEE Mains.</li>
+                    <li>Got AIR 67 in JEE Advanced(almost didnt make it to IIT Bombay cuz closing was 68)</li>
+                    <li>Finished upto grade 3 in trinity keyboard and grade 2 in music theory.</li>
+                    <li>Managed to get the highest not qualifying score in INMO 2024(i got 67 when the cutoff was 68)</li>
+                    <li>Managed to get the highest not qualifying score in INCHO 2024(i got 54.5 and cutoff was 54.5 i still am 
+                        not sure why i didn’t qualify ¯\_(ツ)_/¯)</li>
+                    <li>Qualified INMO 2023 and was a part of IMOTC 2023 which does mean i technically degraded from 
+                        11th to 12th (￣︿￣)</li>
+                    <li>I made this website</li>
+                    <li>Can you tell i'm running out of things</li>
+                    <li>Participated in martial arts competition and got second place.(there were 2 competitors)</li>
+                    <li>Participated in XLR8 and created the worst car in the event(unverified statistic)</li>
+                    <li>Participated in Maths Bazinga hosted by MnP and got past the prelims and won a pretty cool mug 
+                        in the finals</li>
+                    <li>Participated in the Freshman Debate Open hosted by WeSpeak and managed to reach the finals.</li>
+                </ul>
+            </div>
+        </div>
+        <div id="contact" class="section">
+            <div class="roundedbox" id="initcont" style="height: 60px; width: 300px;">
+            <p>You can contact me at:<br>
+                Email: vksshishir@gmail.com<br></p>
+            </div>
+            <div class = "roundedbox" id="socials" style=" width: 500px;">
+            <p >
+                Some of my social media handles are:<br>
+                Discord: soulessquintic<br>
+                Instagram: <a href="https://www.instagram.com/shishir_vuppala/">@shishir_vuppala</a> (dont really use it much tho)<br>
+                Github: <a href="https://github.com/shishirvuppala">shishirvuppala </a> (Literally nothing there rn but <br>hopefully that will change soon :D)
+            </p>
+            </div>
+        </div>
+    <div id = "hobbies" class="section">
+        <h2>HOBBIES</h2>
+        <h3>Click the icon of the hobby you want to know about!</h3>
+            <div id="hobbyicons">
+                <div class="hobbyimage" id="keyboard" onclick="showHobby('keyboard')">
+                    <img src="./images/keyboard.jpg">
+                    <p>keyboard</p>
+                </div>
+                <div class="hobbyimage" id="debating" onclick="showHobby('debating')">
+                    <img src="./images/debating.jpg">
+                    <p>debating</p>
+                </div>
+                <div class="hobbyimage" id="mathematics" onclick="showHobby('mathematics')">
+                    <img src="./images/mathematics.png">
+                    <p>mathematics</p>
+                </div>
+                <div class="hobbyimage" id="gaming" onclick="showHobby('gaming')">
+                    <img src="./images/gaming.png">
+                    <p>gaming</pp>
+                </div>
+                <div class="hobbyimage" id="tabletennis" onclick="showHobby('tabletennis')">
+                    <img src="./images/tabletennis.jpg">
+                    <p>tabletennis</pp>
+                </div>
+            </div>
+        <div id="hobbydetails">
+            <img id = "bighobbyimage" src="">
+            <div id="hello" >
+                <p id = "hobbydesc"></p>
+            </div>
+        </div>
+    </div>
+    </body>
+    <script src="./index.js"></script>
+</html>
+
